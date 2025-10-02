@@ -1,7 +1,7 @@
 # Script-de-Configura-o-de-VLAN-Cisco-Switch
 #
 ! UNIVERSAL VLAN CONFIG SCRIPT - CISCO SWITCH
-! Autor: Seu Nome
+! Autor: dscosta com apoio neste desenvolvimento com IA
 ! Objetivo: Criar e gerenciar VLANs de forma dinâmica e padronizada
 #
 
